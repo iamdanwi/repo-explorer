@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langchain-ollama
+langchain-community
+langchain-chroma
+chromadb
+python-dotenv
+requests
+tiktoken
+motor
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+email-validator
